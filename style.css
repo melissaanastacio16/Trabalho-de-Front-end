@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #fcf8f2; 
+    color: #796d6c; 
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    background-color: rgba(206, 198, 198, 0.8); 
+    padding: 20px;
+    text-align: center;
+    font-style: 'bangers';
+    box-shadow: 0 4px 15px rgba(229, 143, 143, 0.2); 
+    backdrop-filter: blur(5px); 
+}
+.link{
+    font-family: 'bangers', cursive;
+    text-decoration: none;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    color: var(--laranja); 
+}
+.vitrine{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    padding: 60px;
+    margin: 0 auto;
+}
+
+.Turma_do_Charlie_Brown{
+    border: 3px solid var(--laranja);
+    border-radius: 16px; 
+    gap: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: var(--fundo-card);
+    display: flex ;
+    align-items: sppace-between;
+    flex-direction: column;
+    padding: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05); 
+}
+.Turma_do_Charlie_Brown:hover{
+    transform: scale(1.03);
+    transition: transform 0.4s ease;
+    border-color: var(--azul-linus); 
+    box-shadow: 0 8px 20px rgba(51, 91, 112, 0.3); 
+}
+
+h2{
+    font-family: 'bangers';
+    letter-spacing: 3px;
+    text-align: center;
+    color: #5a504e; 
+    font-size: 2rem;
+
+}
+
+:root{
+    --fundo-card: #ffffff; 
+    --laranja: #f3a63b; 
+    --azul-linus: #628fb9; 
+    --brilho: #ffafcc; 
+}
+
+.turma-do-charlie-brown{
+    border: 3px solid var(--laranja);
+    width: 100%;
+    object-fit: cover;
+    height: 520px;
+    border-radius: 12px;
+}
+
+.btn{
+    background-color: var(--azul-linus); 
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 25px; 
+    transition: all 0.3s ease;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.btn:hover {
+    background-color: var(--laranja); 
+}
+
+.p{
+    padding: 20px;
+    text-align: justify;
+    color: #5a504e; 
+    font-size: 1rem;
+    text-align: center;
+  
+}
